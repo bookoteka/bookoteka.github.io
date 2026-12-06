@@ -1,8 +1,14 @@
 [
   {
+    "miniNaglowek": "Wydanie v1.0.3",
+    "naglowek": "bookoteka v1.0.3",
+    "opis": "Wypuściliśmy poprawkę wizualną raportu miesięcznego",
+    "pigulki": ["bookoteka"]
+  },
+  {
     "miniNaglowek":"Wydanie v1.0.2",
     "naglowek": "bookoteka v1.0.2",
-    "opis": "Wypuściliśmy poprawkę wizualną raportu miesięcznego",
+    "opis": "Wypuściliśmy poprawkę wizualną raportu rocznego",
     "pigulki": ["bookoteka"]
   },
   {
