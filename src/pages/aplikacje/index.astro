@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import KafelekAplikacja from '../../components/KafelekAplikacja.astro';
-import { bookoteka, bookotekaserver } from '../../data/wersje';
+import { bookoteka, bookotekaserver, blue } from '../../data/wersje';
 ---
 
 <Layout title="Aplikacje | Bookoteka Apps">
@@ -37,6 +37,16 @@ import { bookoteka, bookotekaserver } from '../../data/wersje';
         pigulki={['Ruby on Rails', 'Tailwind CSS', 'Docker']}
         linkGH='https://github.com/bookoteka/bookotekaserver'
         rout='bookotekaserver'
+      />
+
+      <!-- Kafelek: BookotekaBlue -->
+       <KafelekAplikacja
+        nazwa='BookotekaBlue'
+        wersja=`Stabilna ${blue}`
+        opis='Kompleksowa aplikacja do śledzenia przeczytanych książek oraz fanfików'
+        pigulki={['Tauri', 'React', 'Typescript']}
+        linkGH='https://github.com/bookoteka/blue'
+        rout='blue'
       />
     </div>
   </section>
